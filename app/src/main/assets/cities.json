@@ -1,0 +1,322 @@
+[
+  {
+    "name": "New Delhi",
+    "state": "Delhi",
+    "latitude": 28.6139,
+    "longitude": 77.2090,
+    "pincodes": ["110001", "110011", "110016", "110030"],
+    "prefix": "110"
+  },
+  {
+    "name": "Mumbai",
+    "state": "Maharashtra",
+    "latitude": 19.0760,
+    "longitude": 72.8777,
+    "pincodes": ["400001", "400005", "400020", "400050"],
+    "prefix": "400"
+  },
+  {
+    "name": "Bengaluru",
+    "state": "Karnataka",
+    "latitude": 12.9716,
+    "longitude": 77.5946,
+    "pincodes": ["560001", "560008", "560034", "560038"],
+    "prefix": "560"
+  },
+  {
+    "name": "Chennai",
+    "state": "Tamil Nadu",
+    "latitude": 13.0827,
+    "longitude": 80.2707,
+    "pincodes": ["600001", "600004", "600020", "600040"],
+    "prefix": "600"
+  },
+  {
+    "name": "Hyderabad",
+    "state": "Telangana",
+    "latitude": 17.3850,
+    "longitude": 78.4867,
+    "pincodes": ["500001", "500002", "500008", "500081"],
+    "prefix": "500"
+  },
+  {
+    "name": "Kolkata",
+    "state": "West Bengal",
+    "latitude": 22.5726,
+    "longitude": 88.3639,
+    "pincodes": ["700001", "700016", "700020", "700071"],
+    "prefix": "700"
+  },
+  {
+    "name": "Pune",
+    "state": "Maharashtra",
+    "latitude": 18.5204,
+    "longitude": 73.8567,
+    "pincodes": ["411001", "411004", "411014", "411038"],
+    "prefix": "411"
+  },
+  {
+    "name": "Jaipur",
+    "state": "Rajasthan",
+    "latitude": 26.9124,
+    "longitude": 75.7873,
+    "pincodes": ["302001", "302002", "302004", "302028"],
+    "prefix": "302"
+  },
+  {
+    "name": "Ahmedabad",
+    "state": "Gujarat",
+    "latitude": 23.0225,
+    "longitude": 72.5714,
+    "pincodes": ["380001", "380009", "380015", "380054"],
+    "prefix": "380"
+  },
+  {
+    "name": "Lucknow",
+    "state": "Uttar Pradesh",
+    "latitude": 26.8467,
+    "longitude": 80.9462,
+    "pincodes": ["226001", "226010", "226016"],
+    "prefix": "226"
+  },
+  {
+    "name": "Chandigarh",
+    "state": "Chandigarh",
+    "latitude": 30.7333,
+    "longitude": 76.7794,
+    "pincodes": ["160001", "160017", "160022"],
+    "prefix": "160"
+  },
+  {
+    "name": "Kochi",
+    "state": "Kerala",
+    "latitude": 9.9312,
+    "longitude": 76.2673,
+    "pincodes": ["682001", "682011", "682018"],
+    "prefix": "682"
+  },
+  {
+    "name": "Thiruvananthapuram",
+    "state": "Kerala",
+    "latitude": 8.5241,
+    "longitude": 76.9366,
+    "pincodes": ["695001", "695023", "695527"],
+    "prefix": "695"
+  },
+  {
+    "name": "Panaji",
+    "state": "Goa",
+    "latitude": 15.4909,
+    "longitude": 73.8278,
+    "pincodes": ["403001", "403402", "403516"],
+    "prefix": "403"
+  },
+  {
+    "name": "Udaipur",
+    "state": "Rajasthan",
+    "latitude": 24.5854,
+    "longitude": 73.7125,
+    "pincodes": ["313001", "313002"],
+    "prefix": "313"
+  },
+  {
+    "name": "Jodhpur",
+    "state": "Rajasthan",
+    "latitude": 26.2389,
+    "longitude": 73.0243,
+    "pincodes": ["342001", "342006"],
+    "prefix": "342"
+  },
+  {
+    "name": "Agra",
+    "state": "Uttar Pradesh",
+    "latitude": 27.1767,
+    "longitude": 78.0081,
+    "pincodes": ["282001", "282002"],
+    "prefix": "282"
+  },
+  {
+    "name": "Varanasi",
+    "state": "Uttar Pradesh",
+    "latitude": 25.3176,
+    "longitude": 82.9739,
+    "pincodes": ["221001", "221005", "221007"],
+    "prefix": "221"
+  },
+  {
+    "name": "Dehradun",
+    "state": "Uttarakhand",
+    "latitude": 30.3165,
+    "longitude": 78.0322,
+    "pincodes": ["248001", "248179"],
+    "prefix": "248"
+  },
+  {
+    "name": "Nainital",
+    "state": "Uttarakhand",
+    "latitude": 29.3919,
+    "longitude": 79.4542,
+    "pincodes": ["263001", "263002", "244715"],
+    "prefix": "263"
+  },
+  {
+    "name": "Rishikesh",
+    "state": "Uttarakhand",
+    "latitude": 30.0869,
+    "longitude": 78.2676,
+    "pincodes": ["249201", "249302"],
+    "prefix": "249"
+  },
+  {
+    "name": "Shimla",
+    "state": "Himachal Pradesh",
+    "latitude": 31.1048,
+    "longitude": 77.1734,
+    "pincodes": ["171001", "171002"],
+    "prefix": "171"
+  },
+  {
+    "name": "Manali",
+    "state": "Himachal Pradesh",
+    "latitude": 32.2432,
+    "longitude": 77.1892,
+    "pincodes": ["175131", "175101"],
+    "prefix": "175"
+  },
+  {
+    "name": "Dharamshala",
+    "state": "Himachal Pradesh",
+    "latitude": 32.2190,
+    "longitude": 76.3234,
+    "pincodes": ["176215", "176219"],
+    "prefix": "176"
+  },
+  {
+    "name": "Srinagar",
+    "state": "Jammu & Kashmir",
+    "latitude": 34.0837,
+    "longitude": 74.7973,
+    "pincodes": ["190001", "193403", "192126"],
+    "prefix": "190"
+  },
+  {
+    "name": "Amritsar",
+    "state": "Punjab",
+    "latitude": 31.6340,
+    "longitude": 74.8723,
+    "pincodes": ["143001", "143006"],
+    "prefix": "143"
+  },
+  {
+    "name": "Bhopal",
+    "state": "Madhya Pradesh",
+    "latitude": 23.2599,
+    "longitude": 77.4126,
+    "pincodes": ["462001", "464661"],
+    "prefix": "462"
+  },
+  {
+    "name": "Indore",
+    "state": "Madhya Pradesh",
+    "latitude": 22.7196,
+    "longitude": 75.8577,
+    "pincodes": ["452001", "452010"],
+    "prefix": "452"
+  },
+  {
+    "name": "Bhubaneswar",
+    "state": "Odisha",
+    "latitude": 20.2961,
+    "longitude": 85.8245,
+    "pincodes": ["751001", "752111"],
+    "prefix": "751"
+  },
+  {
+    "name": "Puri",
+    "state": "Odisha",
+    "latitude": 19.8135,
+    "longitude": 85.8312,
+    "pincodes": ["752001", "752002"],
+    "prefix": "752"
+  },
+  {
+    "name": "Visakhapatnam",
+    "state": "Andhra Pradesh",
+    "latitude": 17.6868,
+    "longitude": 83.2185,
+    "pincodes": ["530001", "531149"],
+    "prefix": "530"
+  },
+  {
+    "name": "Tirupati",
+    "state": "Andhra Pradesh",
+    "latitude": 13.6288,
+    "longitude": 79.4192,
+    "pincodes": ["517501", "517504"],
+    "prefix": "517"
+  },
+  {
+    "name": "Mysuru",
+    "state": "Karnataka",
+    "latitude": 12.2958,
+    "longitude": 76.6394,
+    "pincodes": ["570001", "570004"],
+    "prefix": "570"
+  },
+  {
+    "name": "Madurai",
+    "state": "Tamil Nadu",
+    "latitude": 9.9252,
+    "longitude": 78.1198,
+    "pincodes": ["625001", "625002"],
+    "prefix": "625"
+  },
+  {
+    "name": "Guwahati",
+    "state": "Assam",
+    "latitude": 26.1445,
+    "longitude": 91.7362,
+    "pincodes": ["781001", "785609"],
+    "prefix": "781"
+  },
+  {
+    "name": "Shillong",
+    "state": "Meghalaya",
+    "latitude": 25.5788,
+    "longitude": 91.8933,
+    "pincodes": ["793001", "793108"],
+    "prefix": "793"
+  },
+  {
+    "name": "Gangtok",
+    "state": "Sikkim",
+    "latitude": 27.3389,
+    "longitude": 88.6065,
+    "pincodes": ["737101", "737102"],
+    "prefix": "737"
+  },
+  {
+    "name": "Darjeeling",
+    "state": "West Bengal",
+    "latitude": 27.0410,
+    "longitude": 88.2663,
+    "pincodes": ["734101", "734123"],
+    "prefix": "734"
+  },
+  {
+    "name": "Aurangabad",
+    "state": "Maharashtra",
+    "latitude": 19.8762,
+    "longitude": 75.3433,
+    "pincodes": ["431001", "431102"],
+    "prefix": "431"
+  },
+  {
+    "name": "Vadodara",
+    "state": "Gujarat",
+    "latitude": 22.3072,
+    "longitude": 73.1812,
+    "pincodes": ["390001", "393151"],
+    "prefix": "390"
+  }
+]

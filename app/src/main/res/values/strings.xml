@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">Perfect Travel</string>
+    <string name="explore_title">Find Your\nPerfect Place</string>
+    <string name="search_placeholder">Search places, cities, states…</string>
+    <string name="nearby_header">Nearby</string>
+    <string name="see_all">See All</string>
+    <string name="view_details">View details</string>
+    <string name="top_rated">Top rated</string>
+    <string name="location_rationale_title">Nearby places dekhne ke liye location chahiye</string>
+    <string name="location_rationale_subtitle">Your GPS coordinates stay strictly on your device to calculate offline distances across India.</string>
+    <string name="allow">Allow</string>
+    <string name="not_now">Not now</string>
+    <string name="widened_radius_banner">Aapke 50 km mein koi place nahi — nearest dikha rahe hain</string>
+    <string name="reset_location">Reset location</string>
+    <string name="about_label">About</string>
+    <string name="plan_trip">Plan Trip</string>
+    <string name="add_your_own_photo">Add your own photo</string>
+    <string name="trip_planner_title">Trip Planner</string>
+    <string name="traveler_details">Traveler details</string>
+    <string name="continue_cta">Continue</string>
+    <string name="sample_dataset_notice">Place details are a curated sample dataset, not live information</string>
+    <string name="estimate_tooltip">Estimate based on straight-line distance × 1.35 road factor, not live traffic.</string>
+    <string name="nav_explore">Explore</string>
+    <string name="nav_saved">Saved</string>
+    <string name="nav_trips">Trips</string>
+    <string name="nav_profile">Profile</string>
+</resources>

@@ -1,0 +1,6 @@
+{
+  "name": "Perfect Travel",
+  "description": "Offline Indian travel explorer and trip planner with local place database and on-device GPS distance estimates.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
